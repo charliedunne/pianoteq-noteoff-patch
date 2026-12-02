@@ -1,0 +1,10 @@
+# Build artifacts (binaries are built in the repo root by 'make')
+/noteofffix
+/noteofffix_debug
+/noteofffix_test
+/midi_probe
+/midi_send
+
+# Logs and state
+*.log
+.local/

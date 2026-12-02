@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=NoteOff Fix (MIDI)
+Comment=Lifts MIDI note-off velocity 0 to 1 between the keyboard and Pianoteq
+Exec=@SCRIPT@
+Icon=audio-midi
+NoDisplay=false
+Terminal=false
+StartupNotify=false
+X-GNOME-Autostart-enabled=true
